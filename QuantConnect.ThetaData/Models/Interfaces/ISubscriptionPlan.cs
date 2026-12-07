@@ -22,7 +22,7 @@ namespace QuantConnect.Lean.DataSource.ThetaData.Models.Interfaces;
 /// For detailed documentation on ThetaData subscription plans, refer to the following links:
 /// <list type="bullet">
 ///    <item>
-///        <term>https://www.thetadata.net/subscribe</term>
+///        <term>https://www.thetadata.net/pricing</term>
 ///        <description>Institutional Data Retail Pricing</description>
 ///    </item>
 ///    <item>

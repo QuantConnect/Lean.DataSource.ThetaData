@@ -17,7 +17,7 @@ namespace QuantConnect.Lean.DataSource.ThetaData.Models.Enums;
 
 /// <summary>
 /// Enum representing different subscription plan types.
-/// following link: <see href="https://www.thetadata.net/subscribe" /> 
+/// following link: <see href="https://www.thetadata.net/pricing" /> 
 /// </summary>
 public enum SubscriptionPlanType
 {

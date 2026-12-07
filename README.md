@@ -74,7 +74,7 @@ https://github.com/QuantConnect/Lean.DataSource.ThetaData.git
 ```
 
 ## Price Plan
-For detailed information on ThetaData's pricing plans, please refer to the [ThetaData Pricing](https://www.thetadata.net/subscribe) page.
+For detailed information on ThetaData's pricing plans, please refer to the [ThetaData Pricing](https://www.thetadata.net/pricing) page.
 
 ## Documentation
 For detailed documentation on how to use ThetaData Library, please visit [documentation](https://http-docs.thetadata.us/docs/theta-data-rest-api-v2/4g9ms9h4009k0-getting-started).
